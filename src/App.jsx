@@ -10,9 +10,9 @@ import questions from "./data/questions.js";
 
 const App = () => (
   <>
-    <main>
-      <Header />
+    <Header />
 
+    <main>
       <Panel id="register" title="Registro">
         <RegisterForm />
       </Panel>
@@ -39,6 +39,7 @@ const App = () => (
         <AdminQuestionForm />
       </Panel>
     </main>
+
     <Footer />
   </>
 );
