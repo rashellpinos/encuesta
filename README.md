@@ -1,16 +1,31 @@
-# React + Vite
+# Encuesta de la clase
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Laboratorio 1 de Programación Integrativa de Componentes Web. Interfaz de la Encuesta con tres pantallas apiladas: registro, preguntas y administración. Todavía no tiene estado: los formularios se ven pero no guardan nada.
 
-Currently, two official plugins are available:
+## Cómo ejecutar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requisitos: Node 22 y Git.
 
-## React Compiler
+```bash
+git clone https://github.com/rashellpinos/encuesta.git
+cd encuesta
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Luego abre la dirección que muestra la terminal (normalmente http://localhost:5173/).
 
-## Expanding the Oxlint configuration
+## Estructura
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/data/questions.js`: las 3 preguntas de prueba.
+- `src/components/`: un componente por archivo.
+  - `Header` y `Footer`: título de la app y pie.
+  - `Panel`: sección con título que recibe su contenido por `children`.
+  - `RegisterForm`: nombre, correo y carrera.
+  - `QuestionCard`: pregunta con su progreso; recibe sus opciones por `children`.
+  - `ChoiceOption`: una opción de respuesta (radio).
+  - `TextAnswer`: respuesta de texto.
+  - `AdminQuestionForm`: formulario para agregar una pregunta.
+- `src/App.jsx`: compone las tres pantallas, cada una dentro de un `Panel`.
+
+Los datos llegan a los componentes por props: ninguno lee `questions` desde dentro.
