@@ -29,3 +29,12 @@ Luego abre la dirección que muestra la terminal (normalmente http://localhost:5
 - `src/App.jsx`: compone las tres pantallas, cada una dentro de un `Panel`.
 
 Los datos llegan a los componentes por props: ninguno lee `questions` desde dentro.
+
+## Declaración de uso de IA
+
+Usé Claude (Anthropic) para las siguientes actividades:
+
+- Los comandos de Git y GitHub para el repositorio.
+- Una revisión del proyecto contra la rúbrica, que detectó la falta de la etiqueta `header`.
+- La redacción de este README.
+- Los estilos CSS de `src/index.css` con colores de la ESPE.
