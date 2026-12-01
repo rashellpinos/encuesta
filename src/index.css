@@ -175,3 +175,14 @@ footer {
 footer p {
   margin: 0;
 }
+
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+}
+
+button:disabled,
+button:disabled:hover {
+  background: #9aa8a0;
+  cursor: not-allowed;
+}

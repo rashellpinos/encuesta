@@ -1,6 +1,6 @@
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, onAnswer }) => {
   const handleChange = () => {
-    console.log(`Elegiste "${option.label}" en la pregunta ${questionId}`);
+    onAnswer(questionId, option.value);
   };
 
   return (
