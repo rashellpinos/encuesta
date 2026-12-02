@@ -1,4 +1,4 @@
-const TextAnswer = ({ questionId, onAnswer }) => {
+const TextAnswer = ({ questionId, value, onAnswer }) => {
   const handleChange = (event) => {
     onAnswer(questionId, event.target.value);
   };
@@ -9,6 +9,7 @@ const TextAnswer = ({ questionId, onAnswer }) => {
       name={`question-${questionId}`}
       rows={4}
       aria-label="Tu respuesta"
+      value={value}
       onChange={handleChange}
     />
   );
